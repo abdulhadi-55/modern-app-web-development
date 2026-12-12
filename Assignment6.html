@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="C:\Hadi\Assignment 06\Assignment6.js"></script>
+    <style>
+        h3 {
+            cursor: pointer;
+            color: blue;
+        }
+
+        .answer {
+            color: green;
+        }
+
+        #productList {
+            display: flex;
+            gap: 20px;
+        }
+
+        #productList div {
+            border: 1px solid black;
+            padding: 15px;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- /////   task 43     ////  -->
+    <!-- <h1>Welcome to My Page</h1> -->
+
+
+
+    <!-- /////   task 44     ////  -->
+    <!-- <a href="https://www.google.com" onclick="showMessage(); return false;">Click Here</a> -->
+
+
+
+    <!-- /////   task 45     ////  -->
+    <!-- <h1>Button Example</h1>
+    <p id="message">Welcome to my website!</p>
+    <button onclick="changeText()">Click Me</button> -->
+
+
+
+
+    <!-- /////   Mini-Assignment A    ////  -->
+    <!-- <h1>Restaurant Menu</h1>
+    <p>1. Burger - Rs. 500</p>
+    <p>2. Pizza - Rs. 1200</p>
+    <p>3. Biryani - Rs. 350</p>
+    <p>4. Sandwich - Rs. 250</p>
+
+    <button onclick="showSummary()">Show Final Order</button> -->
+
+
+
+
+
+
+
+
+    <!-- /////   part 2    ////  -->
+    <!-- /////  task 46   ////  -->
+    <!-- <h2>Mouse Over and Mouse Out</h2>
+    <img
+        id="myImage"
+        src="https://thewowstyle.com/wp-content/uploads/2015/01/nature-images..jpg"
+        width="600"
+        height="350"
+        onmouseover="changeImage()"
+        onmouseout="originalImage()"
+    > -->
+
+
+
+
+    <!-- /////   task 47   ////  -->
+    <!-- <h2>Type Something</h2>
+    <input type="text" id="userInput" onChange="showText();">
+    <p id="result"></p> -->
+
+
+
+    <!-- /////  task 48    ////  -->
+    <!-- <h2>Enter Your Name</h2>
+    <input type="text" id="userInput"
+    onFocus="makeGreen();" onBlur="checkField();">
+    <p id="error"></p> -->
+
+
+
+
+    <!-- /////   task 49   ////  -->
+    <!-- <h2>Registration Form</h2>
+
+    <label>Name:</label>
+    <input type="text" id="userName">
+
+    <br><br>
+
+    <label>Email:</label>
+    <input type="email" id="userEmail">
+
+    <br><br>
+
+    <label>Password:</label>
+    <input type="password" id="userPassword">
+
+    <br><br>
+
+    <button type="button" onclick="showData();">Submit</button> -->
+
+
+
+
+    <!-- /////   50   ////  -->
+    <!-- <h2>Profile Update Form</h2>
+    <label>Enter Your Name:</label>
+    <input type="text" id="userName">
+
+    <br><br>
+
+    <button type="button" onclick="updateName();">
+        Change Name
+    </button> -->
+
+
+
+
+    <!-- /////   Mini-Assignment B    ////  -->
+    <!-- <h2>Registration Form</h2>
+
+    <label>Name:</label>
+    <input type="text" id="userName"
+    onFocus="makeGreen('userName');"
+    onBlur="checkName();"
+    onChange="showPreview();">
+
+    <p id="nameError"></p>
+
+    <p>Name Preview: <span id="preview"></span></p>
+
+    <br>
+
+    <label>Email:</label>
+    <input type="text" id="userEmail"
+    onFocus="makeGreen('userEmail');"
+    onBlur="checkEmail();">
+
+    <p id="emailError"></p>
+
+    <br>
+
+    <label>Password:</label>
+    <input type="password" id="userPassword"
+    onFocus="makeGreen('userPassword');"
+    onBlur="checkPassword();">
+
+    <p id="passwordError"></p>
+
+    <br>
+
+    <button type="button" onclick="submitForm();">
+        Submit
+    </button>
+
+    <button type="button" onclick="resetForm();">
+        Reset
+    </button>
+
+    <p id="summary"></p> -->
+
+
+
+
+
+
+
+
+    <!-- /////  part 3  //// -->
+    <!-- /////  task 51   //// -->
+    <!-- <p id="myParagraph">Welcome to JavaScript learning.</p>
+    <button onclick="readAndChange()">Change Paragraph</button> -->
+
+
+
+
+
+
+    <!-- /////  task 52   //// -->
+    <!-- <h2>Multiple Paragraphs</h2>
+    <p>My name is Hadi.</p>
+    <p>I am learning JavaScript.</p>
+    <p id="paragraph3">JavaScript is interesting.</p>
+    <button onclick="updateParagraph()">Update Third Paragraph</button>-->
+
+
+
+
+
+
+
+    <!-- /////  task 53   //// -->
+    <!-- <p id="firstParagraph">This is the first paragraph.</p>
+    <p>This is the second paragraph.</p>
+    <h3 id="myHeading">DOM Example</h3>
+    <button onclick="showElements()">Show Elements</button> -->
+
+
+
+
+
+
+
+    <!-- /////  task 54   //// -->
+    <!-- <div id="parent">
+        <p>First Child</p>
+        <p>Second Child</p>
+        <p>Third Child</p>
+    </div>
+    <button onclick="showChildren()">Show Children</button> -->
+
+
+
+
+
+
+
+
+
+
+    <!-- /////  task 55   //// -->
+    <!-- <ul>
+        <li>Apple</li><li>Banana</li><li id="middleItem">Mango</li><li>Orange</li><li>Grapes</li>
+    </ul>
+    <button onclick="showSiblings()">Show Siblings</button>  -->
+
+
+
+
+
+
+
+
+    <!-- /////  Mini-Assignment C  //// -->
+    <!-- <div id="faq1">
+        <h3 id="question1" onclick="toggleAnswer('question1')">
+            1. What is HTML?
+        </h3>
+
+        <p class="answer" style="display:none;">
+            HTML is used to create the structure of a webpage.
+        </p>
+
+    </div>
+
+
+    <div id="faq2">
+
+        <h3 id="question2" onclick="toggleAnswer('question2')">
+            2. What is CSS?
+        </h3>
+
+        <p class="answer" style="display:none;">
+            CSS is used to style a webpage.
+        </p>
+
+    </div>
+
+
+    <div id="faq3">
+
+        <h3 id="question3" onclick="toggleAnswer('question3')">
+            3. What is JavaScript?
+        </h3>
+
+        <p class="answer" style="display:none;">
+            JavaScript is used to make webpages interactive.
+        </p>
+
+    </div> -->
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- /////  part 4  //// -->
+    <!-- /////  task 56   //// -->
+    <!-- <div id="mainDiv">
+
+    <section id="mySection">
+        <p id="myParagraph">This is a nested paragraph.</p>
+    </section>
+
+   </div>
+   <button onclick="findParents()">Find Parents</button>  -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- /////  task 57   //// -->
+    <!-- <div id="productCard">
+
+        <img src="https://placehold.co/150x100?text=Shoes" width="150">
+        <h3>Sports Shoes</h3>
+        <p>Price: Rs. 2500</p>
+        <button id="productButton" onclick="showProduct()">View Product</button>
+
+    </div> -->
+
+
+
+
+
+
+
+    <!-- /////  task 58   //// -->
+    <!-- <ul id="myList">
+
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Mango</li>
+        <li>Orange</li>
+
+    </ul>
+    <button onclick="showListChildren()">Show List Children</button> -->
+
+
+
+
+
+
+
+
+
+    <!-- /////  task 59   //// -->
+    <!-- <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li id="selectedItem">Services</li>
+        <li>Contact</li>
+    </ul>
+
+    <button onclick="highlightItem()">Highlight Menu Item</button> -->
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- /////  task 60   //// -->
+    <!-- <div id="summaryParent">
+        <p id="firstChild">First Paragraph</p>
+        <p id="middleChild">Middle Paragraph</p>
+        <p id="lastChild">Last Paragraph</p>
+    </div>
+    <button onclick="updateElements()">Update Elements</button>  -->
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- /////  Mini-Assignment D   //// -->
+
+
+<!-- 
+    <h2>Dynamic Product Listing</h2>
+
+    <div id="productList">
+        <div id="product1">
+            <h3>Sports Shoes</h3>
+            <p>Rs. 2500</p>
+            <button onclick="addToCart('button1')" id="button1">Add to Cart</button>
+        </div>
+
+        <div id="product2">
+            <h3>Casual Shoes</h3>
+            <p>Rs. 3000</p>
+            <button onclick="addToCart('button2')" id="button2">Add to Cart</button>
+        </div>
+
+        <div id="product3">
+            <h3>Running Shoes</h3>
+            <p>Rs. 3500</p>
+            <button onclick="addToCart('button3')" id="button3">Add to Cart</button>
+        </div>
+    </div>
+
+    <h3>Cart Summary</h3>
+    <p id="cartSummary">Your cart is empty.</p> -->
+
+
+</body>
+</html>
